@@ -1,6 +1,6 @@
 [versions]
-agp = "8.13.2"
-kotlin = "2.0.21"
+agp = "9.5.3"
+kotlin = "2.2.10"
 coreKtx = "1.10.1"
 junit = "4.13.2"
 junitVersion = "1.1.5"
@@ -10,10 +10,12 @@ activityCompose = "1.8.0"
 composeBom = "2024.09.00"
 constraintlayout = "2.2.1"
 navigationComposeVersion = "2.8.5"
-kspVersion = "2.0.21-1.0.28"
+kspVersion = "2.3.6"
 roomVersion = "2.6.1"
 retrofitVersion = "2.11.0"
 #ui = "1.12.1"
+playServicesLocationVersion = "21.3.0"
+cameraXVersion = "1.4.1"
 
 [libraries]
 androidx-constraintlayout = { group = "androidx.constraintlayout", name = "constraintlayout", version.ref = "constraintlayout" }
@@ -40,6 +42,11 @@ androidx-room-compiler = { group = "androidx.room", name = "room-compiler", vers
 #androidx-ui = { group = "androidx.compose.ui", name = "ui", version.ref = "ui" }
 retrofit = { group = "com.squareup.retrofit2", name = "retrofit", version.ref = "retrofitVersion" }
 retrofit-converter-gson = { group = "com.squareup.retrofit2", name = "converter-gson", version.ref = "retrofitVersion" }
+play-services-location = { group = "com.google.android.gms", name = "play-services-location", version.ref = "playServicesLocationVersion" }
+camera-core = { group = "androidx.camera", name = "camera-core", version.ref = "cameraXVersion" }
+camera-camera2 = { group = "androidx.camera", name = "camera-camera2", version.ref = "cameraXVersion" }
+camera-lifecycle = { group = "androidx.camera", name = "camera-lifecycle", version.ref = "cameraXVersion" }
+camera-view = { group = "androidx.camera", name = "camera-view", version.ref = "cameraXVersion" }
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }

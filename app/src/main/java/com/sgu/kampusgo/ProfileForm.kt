@@ -94,5 +94,7 @@ fun ProfileForm(modifier: Modifier = Modifier) {
 fun ProfileFormPreview() {
     KampusGoTheme {
         ProfileForm(modifier = Modifier.padding(24.dp))
+        CampusCheckIn(modifier = Modifier.padding(horizontal = 24.dp))
+        ProfilePhoto(modifier = Modifier.padding(24.dp))
     }
 }

@@ -5,4 +5,6 @@
         <item>Information Systems</item>
         <item>Computer Engineering</item>
     </string-array>
+    <string name="location_rationale">This app needs your location once, to record that you are on campus.</string>
+    <string name="camera_rationale">This app needs the camera once, to attach a photo you can see on this screen.</string>
 </resources>
