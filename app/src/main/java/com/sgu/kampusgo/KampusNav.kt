@@ -1,5 +1,6 @@
 package com.sgu.kampusgo
 
+import NotesScreen
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
@@ -9,7 +10,6 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Edit
 import androidx.compose.material.icons.filled.Home
 import androidx.compose.material.icons.filled.Person
-import androidx.compose.material3.Button
 import androidx.compose.material3.Icon
 import androidx.compose.material3.NavigationBar
 import androidx.compose.material3.NavigationBarItem
@@ -17,9 +17,6 @@ import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
-import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import androidx.navigation.NavGraph.Companion.findStartDestination
@@ -39,7 +36,7 @@ private fun NavHostController.openTab(route: String) {
     }
 }
 @Composable
-fun KampusApp(modifier: Modifier = Modifier) {
+fun KampusApp(modifier: modifier = Modifier) {
     val navController = rememberNavController()
     val backStackEntry by navController.currentBackStackEntryAsState()
     val route = backStackEntry?.destination?.route
@@ -107,7 +104,7 @@ fun KampusApp(modifier: Modifier = Modifier) {
                 NotesScreen()
 //                Text(
 //                    text = "Notes arrive in week 9",
-//                    modifier = Modifier.padding(24.dp),
+//                    modifier = Modifier.padding(24.dp)
 //                )
             }
             composable("profile") {
